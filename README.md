@@ -1,8 +1,8 @@
 # Joel Teixeira
 
-I work on data engineering, analytics and web applications through [DataSky](https://datasky.fr/).
+I work across the full data stack through [DataSky](https://datasky.fr/), covering data engineering, analysis, machine learning and web applications.
 
-My work covers data collection and ingestion, transformation with dbt, data quality, dashboards and application development.
+My work covers data collection and ingestion, transformation with dbt, data quality, exploratory analysis, dashboards, machine learning and application development.
 
 ## Open-source contributions
 
